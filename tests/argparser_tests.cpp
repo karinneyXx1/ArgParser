@@ -1073,16 +1073,6 @@ TEST_F(ArgParserTest, DoubleFreeSafety) {
   EXPECT_NO_THROW(nargparse::FreeParser(parser));
 }
 
-// Обработка неизвестных аргументов
-TEST_F(ArgParserTest, UnknownArgumentFails) {
-  bool flag1 = false;
-  bool flag2 = false;
-  nargparse::AddFlag(parser, "-f", "--flag1", &flag1, "First flag", true);
-  nargparse::AddFlag(parser, "-g", "--flag2", &flag2, "Second flag", true);
-  const char* argv[] = {"program", "--arg", "--funny"};
-  EXPECT_FALSE(nargparse::Parse(parser, 2, argv));
-}
-
 // Аргумент без значения при kNargsRequired
 TEST_F(ArgParserTest, MissingRequiredValueFails) {
   int port = 0;

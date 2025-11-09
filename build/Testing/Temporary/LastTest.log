@@ -1,10 +1,10 @@
-Start testing: Nov 09 20:26 MSK
+Start testing: Nov 09 21:24 MSK
 ----------------------------------------------------------
 1/58 Testing: ArgParserTest.EmptyParser
 1/58 Test: ArgParserTest.EmptyParser
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.EmptyParser" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.EmptyParser" start time: Nov 09 20:26 MSK
+"ArgParserTest.EmptyParser" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -20,10 +20,10 @@ Note: Google Test filter = ArgParserTest.EmptyParser
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.EmptyParser" end time: Nov 09 20:26 MSK
+"ArgParserTest.EmptyParser" end time: Nov 09 21:24 MSK
 "ArgParserTest.EmptyParser" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -31,7 +31,7 @@ Test Passed.
 2/58 Test: ArgParserTest.FlagArguments
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FlagArguments" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.FlagArguments" start time: Nov 09 20:26 MSK
+"ArgParserTest.FlagArguments" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -50,7 +50,7 @@ Note: Google Test filter = ArgParserTest.FlagArguments
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.FlagArguments" end time: Nov 09 20:26 MSK
+"ArgParserTest.FlagArguments" end time: Nov 09 21:24 MSK
 "ArgParserTest.FlagArguments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -58,7 +58,7 @@ Test Passed.
 3/58 Test: ArgParserTest.PositionalArguments
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.PositionalArguments" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.PositionalArguments" start time: Nov 09 20:26 MSK
+"ArgParserTest.PositionalArguments" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -77,7 +77,7 @@ Note: Google Test filter = ArgParserTest.PositionalArguments
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.PositionalArguments" end time: Nov 09 20:26 MSK
+"ArgParserTest.PositionalArguments" end time: Nov 09 21:24 MSK
 "ArgParserTest.PositionalArguments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -85,7 +85,7 @@ Test Passed.
 4/58 Test: ArgParserTest.RepeatedArguments
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.RepeatedArguments" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.RepeatedArguments" start time: Nov 09 20:26 MSK
+"ArgParserTest.RepeatedArguments" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -104,7 +104,7 @@ Note: Google Test filter = ArgParserTest.RepeatedArguments
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.RepeatedArguments" end time: Nov 09 20:26 MSK
+"ArgParserTest.RepeatedArguments" end time: Nov 09 21:24 MSK
 "ArgParserTest.RepeatedArguments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -112,7 +112,7 @@ Test Passed.
 5/58 Test: ArgParserTest.ValidationFunctionSuccess
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.ValidationFunctionSuccess" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.ValidationFunctionSuccess" start time: Nov 09 20:26 MSK
+"ArgParserTest.ValidationFunctionSuccess" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -131,7 +131,7 @@ Note: Google Test filter = ArgParserTest.ValidationFunctionSuccess
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.ValidationFunctionSuccess" end time: Nov 09 20:26 MSK
+"ArgParserTest.ValidationFunctionSuccess" end time: Nov 09 21:24 MSK
 "ArgParserTest.ValidationFunctionSuccess" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -139,7 +139,7 @@ Test Passed.
 6/58 Test: ArgParserTest.ValidationFunctionFailure
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.ValidationFunctionFailure" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.ValidationFunctionFailure" start time: Nov 09 20:26 MSK
+"ArgParserTest.ValidationFunctionFailure" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -158,7 +158,7 @@ Note: Google Test filter = ArgParserTest.ValidationFunctionFailure
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.ValidationFunctionFailure" end time: Nov 09 20:26 MSK
+"ArgParserTest.ValidationFunctionFailure" end time: Nov 09 21:24 MSK
 "ArgParserTest.ValidationFunctionFailure" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -166,7 +166,7 @@ Test Passed.
 7/58 Test: ArgParserTest.HelpFlag
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.HelpFlag" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.HelpFlag" start time: Nov 09 20:26 MSK
+"ArgParserTest.HelpFlag" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -175,10 +175,12 @@ Note: Google Test filter = ArgParserTest.HelpFlag
 [----------] Global test environment set-up.
 [----------] 1 test from ArgParserTest
 [ RUN      ] ArgParserTest.HelpFlag
-Usage: program......Options:
+Usage: program
+Library for parsing command line arguments
+Options:
   -h, --help - help
 
-Use -h or --help to show this help message.
+Use -h or --help to show this help message
 [       OK ] ArgParserTest.HelpFlag (0 ms)
 [----------] 1 test from ArgParserTest (0 ms total)
 
@@ -189,7 +191,7 @@ Use -h or --help to show this help message.
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.HelpFlag" end time: Nov 09 20:26 MSK
+"ArgParserTest.HelpFlag" end time: Nov 09 21:24 MSK
 "ArgParserTest.HelpFlag" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -197,7 +199,7 @@ Test Passed.
 8/58 Test: ArgParserTest.MixedArguments
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MixedArguments" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.MixedArguments" start time: Nov 09 20:26 MSK
+"ArgParserTest.MixedArguments" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -216,7 +218,7 @@ Note: Google Test filter = ArgParserTest.MixedArguments
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.MixedArguments" end time: Nov 09 20:26 MSK
+"ArgParserTest.MixedArguments" end time: Nov 09 21:24 MSK
 "ArgParserTest.MixedArguments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -224,7 +226,7 @@ Test Passed.
 9/58 Test: ArgParserTest.InvalidInteger
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.InvalidInteger" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.InvalidInteger" start time: Nov 09 20:26 MSK
+"ArgParserTest.InvalidInteger" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -243,7 +245,7 @@ Note: Google Test filter = ArgParserTest.InvalidInteger
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.InvalidInteger" end time: Nov 09 20:26 MSK
+"ArgParserTest.InvalidInteger" end time: Nov 09 21:24 MSK
 "ArgParserTest.InvalidInteger" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -251,7 +253,7 @@ Test Passed.
 10/58 Test: ArgParserTest.EmptyArguments
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.EmptyArguments" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.EmptyArguments" start time: Nov 09 20:26 MSK
+"ArgParserTest.EmptyArguments" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -270,7 +272,7 @@ Note: Google Test filter = ArgParserTest.EmptyArguments
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.EmptyArguments" end time: Nov 09 20:26 MSK
+"ArgParserTest.EmptyArguments" end time: Nov 09 21:24 MSK
 "ArgParserTest.EmptyArguments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -278,7 +280,7 @@ Test Passed.
 11/58 Test: ArgParserTest.ShortFlag
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.ShortFlag" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.ShortFlag" start time: Nov 09 20:26 MSK
+"ArgParserTest.ShortFlag" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -297,7 +299,7 @@ Note: Google Test filter = ArgParserTest.ShortFlag
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.ShortFlag" end time: Nov 09 20:26 MSK
+"ArgParserTest.ShortFlag" end time: Nov 09 21:24 MSK
 "ArgParserTest.ShortFlag" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -305,7 +307,7 @@ Test Passed.
 12/58 Test: ArgParserTest.LongFlag
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.LongFlag" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.LongFlag" start time: Nov 09 20:26 MSK
+"ArgParserTest.LongFlag" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -324,7 +326,7 @@ Note: Google Test filter = ArgParserTest.LongFlag
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.LongFlag" end time: Nov 09 20:26 MSK
+"ArgParserTest.LongFlag" end time: Nov 09 21:24 MSK
 "ArgParserTest.LongFlag" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -332,7 +334,7 @@ Test Passed.
 13/58 Test: ArgParserTest.MultipleFlags
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MultipleFlags" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.MultipleFlags" start time: Nov 09 20:26 MSK
+"ArgParserTest.MultipleFlags" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -351,7 +353,7 @@ Note: Google Test filter = ArgParserTest.MultipleFlags
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.MultipleFlags" end time: Nov 09 20:26 MSK
+"ArgParserTest.MultipleFlags" end time: Nov 09 21:24 MSK
 "ArgParserTest.MultipleFlags" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -359,7 +361,7 @@ Test Passed.
 14/58 Test: ArgParserTest.CustomValidationSuccess
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CustomValidationSuccess" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CustomValidationSuccess" start time: Nov 09 20:26 MSK
+"ArgParserTest.CustomValidationSuccess" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -378,7 +380,7 @@ Note: Google Test filter = ArgParserTest.CustomValidationSuccess
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CustomValidationSuccess" end time: Nov 09 20:26 MSK
+"ArgParserTest.CustomValidationSuccess" end time: Nov 09 21:24 MSK
 "ArgParserTest.CustomValidationSuccess" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -386,7 +388,7 @@ Test Passed.
 15/58 Test: ArgParserTest.CustomValidationFailure
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CustomValidationFailure" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CustomValidationFailure" start time: Nov 09 20:26 MSK
+"ArgParserTest.CustomValidationFailure" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -405,7 +407,7 @@ Note: Google Test filter = ArgParserTest.CustomValidationFailure
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CustomValidationFailure" end time: Nov 09 20:26 MSK
+"ArgParserTest.CustomValidationFailure" end time: Nov 09 21:24 MSK
 "ArgParserTest.CustomValidationFailure" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -413,7 +415,7 @@ Test Passed.
 16/58 Test: ArgParserTest.EdgeCases
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.EdgeCases" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.EdgeCases" start time: Nov 09 20:26 MSK
+"ArgParserTest.EdgeCases" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -432,7 +434,7 @@ Note: Google Test filter = ArgParserTest.EdgeCases
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.EdgeCases" end time: Nov 09 20:26 MSK
+"ArgParserTest.EdgeCases" end time: Nov 09 21:24 MSK
 "ArgParserTest.EdgeCases" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -440,7 +442,7 @@ Test Passed.
 17/58 Test: ArgParserTest.NamedArguments
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedArguments" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NamedArguments" start time: Nov 09 20:26 MSK
+"ArgParserTest.NamedArguments" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -459,7 +461,7 @@ Note: Google Test filter = ArgParserTest.NamedArguments
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NamedArguments" end time: Nov 09 20:26 MSK
+"ArgParserTest.NamedArguments" end time: Nov 09 21:24 MSK
 "ArgParserTest.NamedArguments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -467,7 +469,7 @@ Test Passed.
 18/58 Test: ArgParserTest.RequiredNamedArgumentsProvided
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.RequiredNamedArgumentsProvided" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.RequiredNamedArgumentsProvided" start time: Nov 09 20:26 MSK
+"ArgParserTest.RequiredNamedArgumentsProvided" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -483,10 +485,10 @@ Note: Google Test filter = ArgParserTest.RequiredNamedArgumentsProvided
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.RequiredNamedArgumentsProvided" end time: Nov 09 20:26 MSK
+"ArgParserTest.RequiredNamedArgumentsProvided" end time: Nov 09 21:24 MSK
 "ArgParserTest.RequiredNamedArgumentsProvided" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -494,7 +496,7 @@ Test Passed.
 19/58 Test: ArgParserTest.RequiredNamedArgumentsMissing
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.RequiredNamedArgumentsMissing" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.RequiredNamedArgumentsMissing" start time: Nov 09 20:26 MSK
+"ArgParserTest.RequiredNamedArgumentsMissing" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -513,7 +515,7 @@ Note: Google Test filter = ArgParserTest.RequiredNamedArgumentsMissing
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.RequiredNamedArgumentsMissing" end time: Nov 09 20:26 MSK
+"ArgParserTest.RequiredNamedArgumentsMissing" end time: Nov 09 21:24 MSK
 "ArgParserTest.RequiredNamedArgumentsMissing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -521,7 +523,7 @@ Test Passed.
 20/58 Test: ArgParserTest.MixedAllTypes
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MixedAllTypes" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.MixedAllTypes" start time: Nov 09 20:26 MSK
+"ArgParserTest.MixedAllTypes" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -540,7 +542,7 @@ Note: Google Test filter = ArgParserTest.MixedAllTypes
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.MixedAllTypes" end time: Nov 09 20:26 MSK
+"ArgParserTest.MixedAllTypes" end time: Nov 09 21:24 MSK
 "ArgParserTest.MixedAllTypes" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -548,7 +550,7 @@ Test Passed.
 21/58 Test: ArgParserTest.NamedArgumentValidationSuccess
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedArgumentValidationSuccess" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NamedArgumentValidationSuccess" start time: Nov 09 20:26 MSK
+"ArgParserTest.NamedArgumentValidationSuccess" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -567,7 +569,7 @@ Note: Google Test filter = ArgParserTest.NamedArgumentValidationSuccess
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NamedArgumentValidationSuccess" end time: Nov 09 20:26 MSK
+"ArgParserTest.NamedArgumentValidationSuccess" end time: Nov 09 21:24 MSK
 "ArgParserTest.NamedArgumentValidationSuccess" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -575,7 +577,7 @@ Test Passed.
 22/58 Test: ArgParserTest.NamedArgumentValidationFailure
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedArgumentValidationFailure" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NamedArgumentValidationFailure" start time: Nov 09 20:26 MSK
+"ArgParserTest.NamedArgumentValidationFailure" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -594,7 +596,7 @@ Note: Google Test filter = ArgParserTest.NamedArgumentValidationFailure
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NamedArgumentValidationFailure" end time: Nov 09 20:26 MSK
+"ArgParserTest.NamedArgumentValidationFailure" end time: Nov 09 21:24 MSK
 "ArgParserTest.NamedArgumentValidationFailure" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -602,7 +604,7 @@ Test Passed.
 23/58 Test: ArgParserTest.MixedFlagsNamedAndPositional
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MixedFlagsNamedAndPositional" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.MixedFlagsNamedAndPositional" start time: Nov 09 20:26 MSK
+"ArgParserTest.MixedFlagsNamedAndPositional" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -621,7 +623,7 @@ Note: Google Test filter = ArgParserTest.MixedFlagsNamedAndPositional
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.MixedFlagsNamedAndPositional" end time: Nov 09 20:26 MSK
+"ArgParserTest.MixedFlagsNamedAndPositional" end time: Nov 09 21:24 MSK
 "ArgParserTest.MixedFlagsNamedAndPositional" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -629,7 +631,7 @@ Test Passed.
 24/58 Test: ArgParserTest.MultipleNamedArgumentCalls
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MultipleNamedArgumentCalls" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.MultipleNamedArgumentCalls" start time: Nov 09 20:26 MSK
+"ArgParserTest.MultipleNamedArgumentCalls" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -645,10 +647,10 @@ Note: Google Test filter = ArgParserTest.MultipleNamedArgumentCalls
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.MultipleNamedArgumentCalls" end time: Nov 09 20:26 MSK
+"ArgParserTest.MultipleNamedArgumentCalls" end time: Nov 09 21:24 MSK
 "ArgParserTest.MultipleNamedArgumentCalls" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -656,7 +658,7 @@ Test Passed.
 25/58 Test: ArgParserTest.EqualsSignSyntax
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.EqualsSignSyntax" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.EqualsSignSyntax" start time: Nov 09 20:26 MSK
+"ArgParserTest.EqualsSignSyntax" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -665,17 +667,17 @@ Note: Google Test filter = ArgParserTest.EqualsSignSyntax
 [----------] Global test environment set-up.
 [----------] 1 test from ArgParserTest
 [ RUN      ] ArgParserTest.EqualsSignSyntax
-[       OK ] ArgParserTest.EqualsSignSyntax (0 ms)
-[----------] 1 test from ArgParserTest (0 ms total)
+[       OK ] ArgParserTest.EqualsSignSyntax (4 ms)
+[----------] 1 test from ArgParserTest (4 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
+[==========] 1 test from 1 test suite ran. (4 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.EqualsSignSyntax" end time: Nov 09 20:26 MSK
+"ArgParserTest.EqualsSignSyntax" end time: Nov 09 21:24 MSK
 "ArgParserTest.EqualsSignSyntax" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -683,7 +685,7 @@ Test Passed.
 26/58 Test: ArgParserTest.DuplicateSingleArgument
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.DuplicateSingleArgument" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.DuplicateSingleArgument" start time: Nov 09 20:26 MSK
+"ArgParserTest.DuplicateSingleArgument" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -702,7 +704,7 @@ Note: Google Test filter = ArgParserTest.DuplicateSingleArgument
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.DuplicateSingleArgument" end time: Nov 09 20:26 MSK
+"ArgParserTest.DuplicateSingleArgument" end time: Nov 09 21:24 MSK
 "ArgParserTest.DuplicateSingleArgument" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -710,7 +712,7 @@ Test Passed.
 27/58 Test: ArgParserTest.FloatValidationSuccess
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FloatValidationSuccess" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.FloatValidationSuccess" start time: Nov 09 20:26 MSK
+"ArgParserTest.FloatValidationSuccess" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -726,10 +728,10 @@ Note: Google Test filter = ArgParserTest.FloatValidationSuccess
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.FloatValidationSuccess" end time: Nov 09 20:26 MSK
+"ArgParserTest.FloatValidationSuccess" end time: Nov 09 21:24 MSK
 "ArgParserTest.FloatValidationSuccess" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -737,7 +739,7 @@ Test Passed.
 28/58 Test: ArgParserTest.FloatValidationFailure
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FloatValidationFailure" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.FloatValidationFailure" start time: Nov 09 20:26 MSK
+"ArgParserTest.FloatValidationFailure" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -756,7 +758,7 @@ Note: Google Test filter = ArgParserTest.FloatValidationFailure
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.FloatValidationFailure" end time: Nov 09 20:26 MSK
+"ArgParserTest.FloatValidationFailure" end time: Nov 09 21:24 MSK
 "ArgParserTest.FloatValidationFailure" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -764,7 +766,7 @@ Test Passed.
 29/58 Test: ArgParserTest.FloatVectorValidationSuccess
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FloatVectorValidationSuccess" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.FloatVectorValidationSuccess" start time: Nov 09 20:26 MSK
+"ArgParserTest.FloatVectorValidationSuccess" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -780,10 +782,10 @@ Note: Google Test filter = ArgParserTest.FloatVectorValidationSuccess
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.FloatVectorValidationSuccess" end time: Nov 09 20:26 MSK
+"ArgParserTest.FloatVectorValidationSuccess" end time: Nov 09 21:24 MSK
 "ArgParserTest.FloatVectorValidationSuccess" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -791,7 +793,7 @@ Test Passed.
 30/58 Test: ArgParserTest.FloatVectorValidationFailure
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FloatVectorValidationFailure" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.FloatVectorValidationFailure" start time: Nov 09 20:26 MSK
+"ArgParserTest.FloatVectorValidationFailure" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -807,10 +809,10 @@ Note: Google Test filter = ArgParserTest.FloatVectorValidationFailure
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.FloatVectorValidationFailure" end time: Nov 09 20:26 MSK
+"ArgParserTest.FloatVectorValidationFailure" end time: Nov 09 21:24 MSK
 "ArgParserTest.FloatVectorValidationFailure" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -818,7 +820,7 @@ Test Passed.
 31/58 Test: ArgParserTest.StringValidationSuccess
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringValidationSuccess" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.StringValidationSuccess" start time: Nov 09 20:26 MSK
+"ArgParserTest.StringValidationSuccess" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -834,10 +836,10 @@ Note: Google Test filter = ArgParserTest.StringValidationSuccess
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.StringValidationSuccess" end time: Nov 09 20:26 MSK
+"ArgParserTest.StringValidationSuccess" end time: Nov 09 21:24 MSK
 "ArgParserTest.StringValidationSuccess" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -845,7 +847,7 @@ Test Passed.
 32/58 Test: ArgParserTest.StringValidationFailure
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringValidationFailure" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.StringValidationFailure" start time: Nov 09 20:26 MSK
+"ArgParserTest.StringValidationFailure" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -864,7 +866,7 @@ Note: Google Test filter = ArgParserTest.StringValidationFailure
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.StringValidationFailure" end time: Nov 09 20:26 MSK
+"ArgParserTest.StringValidationFailure" end time: Nov 09 21:24 MSK
 "ArgParserTest.StringValidationFailure" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -872,7 +874,7 @@ Test Passed.
 33/58 Test: ArgParserTest.StringGracefulOverflow
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringGracefulOverflow" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.StringGracefulOverflow" start time: Nov 09 20:26 MSK
+"ArgParserTest.StringGracefulOverflow" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -891,7 +893,7 @@ Note: Google Test filter = ArgParserTest.StringGracefulOverflow
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.StringGracefulOverflow" end time: Nov 09 20:26 MSK
+"ArgParserTest.StringGracefulOverflow" end time: Nov 09 21:24 MSK
 "ArgParserTest.StringGracefulOverflow" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -899,7 +901,7 @@ Test Passed.
 34/58 Test: ArgParserTest.StringVectorValidationSuccess
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringVectorValidationSuccess" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.StringVectorValidationSuccess" start time: Nov 09 20:26 MSK
+"ArgParserTest.StringVectorValidationSuccess" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -918,7 +920,7 @@ Note: Google Test filter = ArgParserTest.StringVectorValidationSuccess
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.StringVectorValidationSuccess" end time: Nov 09 20:26 MSK
+"ArgParserTest.StringVectorValidationSuccess" end time: Nov 09 21:24 MSK
 "ArgParserTest.StringVectorValidationSuccess" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -926,7 +928,7 @@ Test Passed.
 35/58 Test: ArgParserTest.StringVectorValidationFailure
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringVectorValidationFailure" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.StringVectorValidationFailure" start time: Nov 09 20:26 MSK
+"ArgParserTest.StringVectorValidationFailure" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -945,7 +947,7 @@ Note: Google Test filter = ArgParserTest.StringVectorValidationFailure
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.StringVectorValidationFailure" end time: Nov 09 20:26 MSK
+"ArgParserTest.StringVectorValidationFailure" end time: Nov 09 21:24 MSK
 "ArgParserTest.StringVectorValidationFailure" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -953,7 +955,7 @@ Test Passed.
 36/58 Test: ArgParserTest.StringVectorLifetimes
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringVectorLifetimes" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.StringVectorLifetimes" start time: Nov 09 20:26 MSK
+"ArgParserTest.StringVectorLifetimes" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -972,7 +974,7 @@ Note: Google Test filter = ArgParserTest.StringVectorLifetimes
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.StringVectorLifetimes" end time: Nov 09 20:26 MSK
+"ArgParserTest.StringVectorLifetimes" end time: Nov 09 21:24 MSK
 "ArgParserTest.StringVectorLifetimes" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -980,7 +982,7 @@ Test Passed.
 37/58 Test: ArgParserTest.MixedTypesWithValidation
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MixedTypesWithValidation" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.MixedTypesWithValidation" start time: Nov 09 20:26 MSK
+"ArgParserTest.MixedTypesWithValidation" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -999,7 +1001,7 @@ Note: Google Test filter = ArgParserTest.MixedTypesWithValidation
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.MixedTypesWithValidation" end time: Nov 09 20:26 MSK
+"ArgParserTest.MixedTypesWithValidation" end time: Nov 09 21:24 MSK
 "ArgParserTest.MixedTypesWithValidation" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1007,7 +1009,7 @@ Test Passed.
 38/58 Test: ArgParserTest.PositionalFloatArguments
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.PositionalFloatArguments" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.PositionalFloatArguments" start time: Nov 09 20:26 MSK
+"ArgParserTest.PositionalFloatArguments" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1026,7 +1028,7 @@ Note: Google Test filter = ArgParserTest.PositionalFloatArguments
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.PositionalFloatArguments" end time: Nov 09 20:26 MSK
+"ArgParserTest.PositionalFloatArguments" end time: Nov 09 21:24 MSK
 "ArgParserTest.PositionalFloatArguments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1034,7 +1036,7 @@ Test Passed.
 39/58 Test: ArgParserTest.StructureBasedOptions
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StructureBasedOptions" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.StructureBasedOptions" start time: Nov 09 20:26 MSK
+"ArgParserTest.StructureBasedOptions" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1053,7 +1055,7 @@ Note: Google Test filter = ArgParserTest.StructureBasedOptions
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.StructureBasedOptions" end time: Nov 09 20:26 MSK
+"ArgParserTest.StructureBasedOptions" end time: Nov 09 21:24 MSK
 "ArgParserTest.StructureBasedOptions" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1061,7 +1063,7 @@ Test Passed.
 40/58 Test: ArgParserTest.NestedStructureOptions
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NestedStructureOptions" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NestedStructureOptions" start time: Nov 09 20:26 MSK
+"ArgParserTest.NestedStructureOptions" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1080,7 +1082,7 @@ Note: Google Test filter = ArgParserTest.NestedStructureOptions
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NestedStructureOptions" end time: Nov 09 20:26 MSK
+"ArgParserTest.NestedStructureOptions" end time: Nov 09 21:24 MSK
 "ArgParserTest.NestedStructureOptions" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1088,7 +1090,7 @@ Test Passed.
 41/58 Test: ArgParserTest.ComplexStructureWithMixedTypes
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.ComplexStructureWithMixedTypes" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.ComplexStructureWithMixedTypes" start time: Nov 09 20:26 MSK
+"ArgParserTest.ComplexStructureWithMixedTypes" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1107,7 +1109,7 @@ Note: Google Test filter = ArgParserTest.ComplexStructureWithMixedTypes
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.ComplexStructureWithMixedTypes" end time: Nov 09 20:26 MSK
+"ArgParserTest.ComplexStructureWithMixedTypes" end time: Nov 09 21:24 MSK
 "ArgParserTest.ComplexStructureWithMixedTypes" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1115,7 +1117,7 @@ Test Passed.
 42/58 Test: ArgParserTest.NargsOneOrMoreWithNoValues
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NargsOneOrMoreWithNoValues" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NargsOneOrMoreWithNoValues" start time: Nov 09 20:26 MSK
+"ArgParserTest.NargsOneOrMoreWithNoValues" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1134,7 +1136,7 @@ Note: Google Test filter = ArgParserTest.NargsOneOrMoreWithNoValues
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NargsOneOrMoreWithNoValues" end time: Nov 09 20:26 MSK
+"ArgParserTest.NargsOneOrMoreWithNoValues" end time: Nov 09 21:24 MSK
 "ArgParserTest.NargsOneOrMoreWithNoValues" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1142,7 +1144,7 @@ Test Passed.
 43/58 Test: ArgParserTest.NargsOneOrMoreWithSingleValue
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NargsOneOrMoreWithSingleValue" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NargsOneOrMoreWithSingleValue" start time: Nov 09 20:26 MSK
+"ArgParserTest.NargsOneOrMoreWithSingleValue" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1161,7 +1163,7 @@ Note: Google Test filter = ArgParserTest.NargsOneOrMoreWithSingleValue
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NargsOneOrMoreWithSingleValue" end time: Nov 09 20:26 MSK
+"ArgParserTest.NargsOneOrMoreWithSingleValue" end time: Nov 09 21:24 MSK
 "ArgParserTest.NargsOneOrMoreWithSingleValue" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1169,7 +1171,7 @@ Test Passed.
 44/58 Test: ArgParserTest.NargsOneOrMoreWithMultipleValues
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NargsOneOrMoreWithMultipleValues" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NargsOneOrMoreWithMultipleValues" start time: Nov 09 20:26 MSK
+"ArgParserTest.NargsOneOrMoreWithMultipleValues" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1188,7 +1190,7 @@ Note: Google Test filter = ArgParserTest.NargsOneOrMoreWithMultipleValues
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NargsOneOrMoreWithMultipleValues" end time: Nov 09 20:26 MSK
+"ArgParserTest.NargsOneOrMoreWithMultipleValues" end time: Nov 09 21:24 MSK
 "ArgParserTest.NargsOneOrMoreWithMultipleValues" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1196,7 +1198,7 @@ Test Passed.
 45/58 Test: ArgParserTest.NamedNargsOneOrMoreWithNoValues
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedNargsOneOrMoreWithNoValues" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NamedNargsOneOrMoreWithNoValues" start time: Nov 09 20:26 MSK
+"ArgParserTest.NamedNargsOneOrMoreWithNoValues" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1215,7 +1217,7 @@ Note: Google Test filter = ArgParserTest.NamedNargsOneOrMoreWithNoValues
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NamedNargsOneOrMoreWithNoValues" end time: Nov 09 20:26 MSK
+"ArgParserTest.NamedNargsOneOrMoreWithNoValues" end time: Nov 09 21:24 MSK
 "ArgParserTest.NamedNargsOneOrMoreWithNoValues" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1223,7 +1225,7 @@ Test Passed.
 46/58 Test: ArgParserTest.NamedNargsOneOrMoreWithValues
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedNargsOneOrMoreWithValues" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NamedNargsOneOrMoreWithValues" start time: Nov 09 20:26 MSK
+"ArgParserTest.NamedNargsOneOrMoreWithValues" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1242,7 +1244,7 @@ Note: Google Test filter = ArgParserTest.NamedNargsOneOrMoreWithValues
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NamedNargsOneOrMoreWithValues" end time: Nov 09 20:26 MSK
+"ArgParserTest.NamedNargsOneOrMoreWithValues" end time: Nov 09 21:24 MSK
 "ArgParserTest.NamedNargsOneOrMoreWithValues" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1250,7 +1252,7 @@ Test Passed.
 47/58 Test: ArgParserTest.FunnyArgumentValue
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FunnyArgumentValue" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.FunnyArgumentValue" start time: Nov 09 20:26 MSK
+"ArgParserTest.FunnyArgumentValue" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1269,7 +1271,7 @@ Note: Google Test filter = ArgParserTest.FunnyArgumentValue
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.FunnyArgumentValue" end time: Nov 09 20:26 MSK
+"ArgParserTest.FunnyArgumentValue" end time: Nov 09 21:24 MSK
 "ArgParserTest.FunnyArgumentValue" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1277,7 +1279,7 @@ Test Passed.
 48/58 Test: ArgParserTest.CStyleIterationNamedInt
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationNamedInt" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CStyleIterationNamedInt" start time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationNamedInt" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1296,7 +1298,7 @@ Note: Google Test filter = ArgParserTest.CStyleIterationNamedInt
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CStyleIterationNamedInt" end time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationNamedInt" end time: Nov 09 21:24 MSK
 "ArgParserTest.CStyleIterationNamedInt" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1304,7 +1306,7 @@ Test Passed.
 49/58 Test: ArgParserTest.CStyleIterationNamedFloat
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationNamedFloat" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CStyleIterationNamedFloat" start time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationNamedFloat" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1323,7 +1325,7 @@ Note: Google Test filter = ArgParserTest.CStyleIterationNamedFloat
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CStyleIterationNamedFloat" end time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationNamedFloat" end time: Nov 09 21:24 MSK
 "ArgParserTest.CStyleIterationNamedFloat" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1331,7 +1333,7 @@ Test Passed.
 50/58 Test: ArgParserTest.CStyleIterationNamedString
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationNamedString" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CStyleIterationNamedString" start time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationNamedString" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1347,10 +1349,10 @@ Note: Google Test filter = ArgParserTest.CStyleIterationNamedString
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CStyleIterationNamedString" end time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationNamedString" end time: Nov 09 21:24 MSK
 "ArgParserTest.CStyleIterationNamedString" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1358,7 +1360,7 @@ Test Passed.
 51/58 Test: ArgParserTest.CStyleIterationPositionalInt
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationPositionalInt" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CStyleIterationPositionalInt" start time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationPositionalInt" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1377,7 +1379,7 @@ Note: Google Test filter = ArgParserTest.CStyleIterationPositionalInt
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CStyleIterationPositionalInt" end time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationPositionalInt" end time: Nov 09 21:24 MSK
 "ArgParserTest.CStyleIterationPositionalInt" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1385,7 +1387,7 @@ Test Passed.
 52/58 Test: ArgParserTest.CStyleIterationPositionalString
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationPositionalString" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CStyleIterationPositionalString" start time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationPositionalString" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1404,7 +1406,7 @@ Note: Google Test filter = ArgParserTest.CStyleIterationPositionalString
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CStyleIterationPositionalString" end time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationPositionalString" end time: Nov 09 21:24 MSK
 "ArgParserTest.CStyleIterationPositionalString" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1412,7 +1414,7 @@ Test Passed.
 53/58 Test: ArgParserTest.CStyleIterationEmpty
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationEmpty" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CStyleIterationEmpty" start time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationEmpty" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1428,10 +1430,10 @@ Note: Google Test filter = ArgParserTest.CStyleIterationEmpty
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CStyleIterationEmpty" end time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationEmpty" end time: Nov 09 21:24 MSK
 "ArgParserTest.CStyleIterationEmpty" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1439,7 +1441,7 @@ Test Passed.
 54/58 Test: ArgParserTest.CStyleIterationMixed
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationMixed" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.CStyleIterationMixed" start time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationMixed" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1458,7 +1460,7 @@ Note: Google Test filter = ArgParserTest.CStyleIterationMixed
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.CStyleIterationMixed" end time: Nov 09 20:26 MSK
+"ArgParserTest.CStyleIterationMixed" end time: Nov 09 21:24 MSK
 "ArgParserTest.CStyleIterationMixed" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1466,7 +1468,7 @@ Test Passed.
 55/58 Test: ArgParserTest.NullptrSafety
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NullptrSafety" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.NullptrSafety" start time: Nov 09 20:26 MSK
+"ArgParserTest.NullptrSafety" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1475,7 +1477,36 @@ Note: Google Test filter = ArgParserTest.NullptrSafety
 [----------] Global test environment set-up.
 [----------] 1 test from ArgParserTest
 [ RUN      ] ArgParserTest.NullptrSafety
-help[       OK ] ArgParserTest.NullptrSafety (0 ms)
+Argument Parser Library
+=======================
+
+This library provides command-line argument parsing functionality.
+
+Nargs options:
+  kNargsRequired  - exactly one value (default)
+  kNargsOptional  - zero or one value
+  kNargsOneOrMore - one or more values
+  kNargsZeroOrMore - zero or more values
+
+Supported argument types:
+  - Flags (boolean)
+  - Integers
+  - Floating-point numbers
+  - Strings
+
+Available functions:
+  CreateParser()     - Create argument parser instance
+  AddFlag()          - Add boolean flag argument
+  AddIntArgument()   - Add integer argument
+  AddFloatArgument() - Add floating-point argument
+  AddStringArgument()- Add string argument
+  Parse()            - Parse command line arguments
+  GetRepeated()      - Get repeated argument values
+  GetRepeatedCount() - Get number of repeated values
+  AddHelp()          - Add automatic --help flag
+  FreeParser()       - Clean up parser resources
+
+[       OK ] ArgParserTest.NullptrSafety (0 ms)
 [----------] 1 test from ArgParserTest (0 ms total)
 
 [----------] Global test environment tear-down
@@ -1485,7 +1516,7 @@ help[       OK ] ArgParserTest.NullptrSafety (0 ms)
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.NullptrSafety" end time: Nov 09 20:26 MSK
+"ArgParserTest.NullptrSafety" end time: Nov 09 21:24 MSK
 "ArgParserTest.NullptrSafety" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1493,7 +1524,7 @@ Test Passed.
 56/58 Test: ArgParserTest.DoubleFreeSafety
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.DoubleFreeSafety" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.DoubleFreeSafety" start time: Nov 09 20:26 MSK
+"ArgParserTest.DoubleFreeSafety" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1512,7 +1543,7 @@ Note: Google Test filter = ArgParserTest.DoubleFreeSafety
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.DoubleFreeSafety" end time: Nov 09 20:26 MSK
+"ArgParserTest.DoubleFreeSafety" end time: Nov 09 21:24 MSK
 "ArgParserTest.DoubleFreeSafety" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1520,7 +1551,7 @@ Test Passed.
 57/58 Test: ArgParserTest.UnknownArgumentFails
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.UnknownArgumentFails" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.UnknownArgumentFails" start time: Nov 09 20:26 MSK
+"ArgParserTest.UnknownArgumentFails" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1530,16 +1561,16 @@ Note: Google Test filter = ArgParserTest.UnknownArgumentFails
 [----------] 1 test from ArgParserTest
 [ RUN      ] ArgParserTest.UnknownArgumentFails
 [       OK ] ArgParserTest.UnknownArgumentFails (0 ms)
-[----------] 1 test from ArgParserTest (0 ms total)
+[----------] 1 test from ArgParserTest (1 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
+[==========] 1 test from 1 test suite ran. (1 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.UnknownArgumentFails" end time: Nov 09 20:26 MSK
+"ArgParserTest.UnknownArgumentFails" end time: Nov 09 21:24 MSK
 "ArgParserTest.UnknownArgumentFails" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -1547,7 +1578,7 @@ Test Passed.
 58/58 Test: ArgParserTest.MissingRequiredValueFails
 Command: "/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MissingRequiredValueFails" "--gtest_also_run_disabled_tests"
 Directory: /home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests
-"ArgParserTest.MissingRequiredValueFails" start time: Nov 09 20:26 MSK
+"ArgParserTest.MissingRequiredValueFails" start time: Nov 09 21:24 MSK
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -1566,8 +1597,8 @@ Note: Google Test filter = ArgParserTest.MissingRequiredValueFails
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ArgParserTest.MissingRequiredValueFails" end time: Nov 09 20:26 MSK
+"ArgParserTest.MissingRequiredValueFails" end time: Nov 09 21:24 MSK
 "ArgParserTest.MissingRequiredValueFails" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Nov 09 20:26 MSK
+End testing: Nov 09 21:24 MSK
