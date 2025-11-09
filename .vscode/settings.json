@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "cstdbool": "cpp",
+        "new": "cpp",
+        "iostream": "cpp",
+        "ostream": "cpp"
+    }
+}

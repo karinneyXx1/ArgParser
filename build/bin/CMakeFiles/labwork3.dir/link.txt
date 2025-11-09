@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/labwork3.dir/link.d CMakeFiles/labwork3.dir/main.cpp.o -o labwork3  ../lib/libargparser.a

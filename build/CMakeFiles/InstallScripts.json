@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/karina/ITMO/\u043e\u0441\u043d\u043e\u0432\u044b \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f/labwork3-karinneyXx1/build/cmake_install.cmake",
+		"/home/karina/ITMO/\u043e\u0441\u043d\u043e\u0432\u044b \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f/labwork3-karinneyXx1/build/lib/cmake_install.cmake",
+		"/home/karina/ITMO/\u043e\u0441\u043d\u043e\u0432\u044b \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f/labwork3-karinneyXx1/build/bin/cmake_install.cmake",
+		"/home/karina/ITMO/\u043e\u0441\u043d\u043e\u0432\u044b \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f/labwork3-karinneyXx1/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

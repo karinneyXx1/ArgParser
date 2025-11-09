@@ -1,0 +1,15 @@
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/CMakeFiles/test.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/CMakeFiles/edit_cache.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/CMakeFiles/rebuild_cache.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/lib/CMakeFiles/argparser.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/lib/CMakeFiles/test.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/lib/CMakeFiles/edit_cache.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/lib/CMakeFiles/rebuild_cache.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/bin/CMakeFiles/labwork3.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/bin/CMakeFiles/test.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/bin/CMakeFiles/edit_cache.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/bin/CMakeFiles/rebuild_cache.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/CMakeFiles/argparser_tests.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/CMakeFiles/test.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/CMakeFiles/edit_cache.dir
+/home/karina/ITMO/основы программирования/labwork3-karinneyXx1/build/tests/CMakeFiles/rebuild_cache.dir
