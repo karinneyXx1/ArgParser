@@ -60,7 +60,7 @@ static bool IncreaseArgsCapacity(ArgumentParser parser) {
     new_args[i].long_name = nullptr;
     new_args[i].description = nullptr;
     new_args[i].dest = nullptr;
-    new_args[i].type = ARG_INT;
+    new_args[i].type = kArgInt;
     new_args[i].nargs = kNargsRequired;
     new_args[i].validate = nullptr;
     new_args[i].err_msg = nullptr;
@@ -177,11 +177,11 @@ static bool ParseFloatValue(const char* str, float* result) {
 static bool ParseValueByType(ArgumentParser parser, ArgumentSpec* spec,
                              const char* str, void* result) {
   switch (spec->type) {
-    case ARG_INT:
+    case kArgInt:
       return ParseIntValue(str, static_cast<int*>(result));
-    case ARG_FLOAT:
+    case kArgFloat:
       return ParseFloatValue(str, static_cast<float*>(result));
-    case ARG_STRING: {
+    case kArgString: {
       size_t arg_len = strlen(str);
       if (arg_len >= parser->max_arg_len) return false;
       char* dest = static_cast<char*>(result);
@@ -198,11 +198,11 @@ static bool ValidateValueByType(ArgumentSpec* spec, void* value) {
   if (!spec->validate) return true;
 
   switch (spec->type) {
-    case ARG_INT:
+    case kArgInt:
       return ((ValidateInt)spec->validate)(*static_cast<int*>(value));
-    case ARG_FLOAT:
+    case kArgFloat:
       return ((ValidateFloat)spec->validate)(*static_cast<float*>(value));
-    case ARG_STRING:
+    case kArgString:
       return ((ValidateString)spec->validate)(static_cast<char*>(value));
     default:
       return false;
@@ -261,13 +261,13 @@ static bool AddToRepeatedValues(ArgumentParser parser, ArgumentSpec* spec,
                                 const char* arg) {
   size_t element_size = 0;
   switch (spec->type) {
-    case ARG_INT:
+    case kArgInt:
       element_size = sizeof(int);
       break;
-    case ARG_FLOAT:
+    case kArgFloat:
       element_size = sizeof(float);
       break;
-    case ARG_STRING:
+    case kArgString:
       element_size = sizeof(char) * parser->max_arg_len;
       break;
     default:
@@ -314,19 +314,19 @@ static void CopyFirstValueToDest(ArgumentSpec* spec) {
   if (!spec || !spec->dest || spec->repeated_size == 0) return;
 
   switch (spec->type) {
-    case ARG_INT: {
+    case kArgInt: {
       int* values = static_cast<int*>(spec->repeated_values);
       int* dest = static_cast<int*>(spec->dest);
       *dest = values[0];
       break;
     }
-    case ARG_FLOAT: {
+    case kArgFloat: {
       float* values = static_cast<float*>(spec->repeated_values);
       float* dest = static_cast<float*>(spec->dest);
       *dest = values[0];
       break;
     }
-    case ARG_STRING: {
+    case kArgString: {
       char* values = static_cast<char*>(spec->repeated_values);
       char* dest = static_cast<char*>(spec->dest);
       strcpy(dest, values);
@@ -422,7 +422,7 @@ static bool ProcessEqualsSyntax(ArgumentParser parser, const char* arg) {
     return false;
   }
 
-  if (spec->type == ARG_STRING) {
+  if (spec->type == kArgString) {
     size_t value_len = strlen(value);
     if (value_len >= parser->max_arg_len) {
       return false;
@@ -448,7 +448,7 @@ static bool ProcessNegativeNumberAsPositional(ArgumentParser parser,
   ArgumentSpec* spec = FindPositionalArgument(parser, *positional_index);
   if (!spec) return false;
 
-  if (spec->type != ARG_INT && spec->type != ARG_FLOAT) {
+  if (spec->type != kArgInt && spec->type != kArgFloat) {
     return false;
   }
 
@@ -622,19 +622,19 @@ bool GetRepeated(ArgumentParser parser, const char* name, int index,
         return false;
       }
       switch (arg->type) {
-        case ARG_INT: {
+        case kArgInt: {
           int* values = static_cast<int*>(arg->repeated_values);
           int* out_int = static_cast<int*>(out_value);
           *out_int = values[index];
           return true;
         }
-        case ARG_FLOAT: {
+        case kArgFloat: {
           float* values = static_cast<float*>(arg->repeated_values);
           float* out_float = static_cast<float*>(out_value);
           *out_float = values[index];
           return true;
         }
-        case ARG_STRING: {
+        case kArgString: {
           char* values = static_cast<char*>(arg->repeated_values);
           const char** out_str_ptr = static_cast<const char**>(out_value);
           *out_str_ptr = values + (index * parser->max_arg_len);
@@ -660,7 +660,7 @@ bool AddFlag(ArgumentParser parser, const char* short_name,
   arg->long_name = long_name;
   arg->description = description;
   arg->dest = dest;
-  arg->type = ARG_FLAG;
+  arg->type = kArgFlag;
   arg->nargs = kNargsRequired;
   arg->validate = nullptr;
   arg->err_msg = nullptr;
@@ -705,7 +705,7 @@ bool AddArgument(ArgumentParser parser, const char* short_name,
                  const char* long_name, int* dest, const char* description,
                  Nargs nargs, ValidateInt validate, const char* err_msg) {
   return AddArgumentCommon(parser, short_name, long_name, dest, description,
-                           nargs, ARG_INT, reinterpret_cast<void*>(validate),
+                           nargs, kArgInt, reinterpret_cast<void*>(validate),
                            err_msg);
 }
 
@@ -713,7 +713,7 @@ bool AddArgument(ArgumentParser parser, const char* short_name,
                  const char* long_name, float* dest, const char* description,
                  Nargs nargs, ValidateFloat validate, const char* err_msg) {
   return AddArgumentCommon(parser, short_name, long_name, dest, description,
-                           nargs, ARG_FLOAT, reinterpret_cast<void*>(validate),
+                           nargs, kArgFloat, reinterpret_cast<void*>(validate),
                            err_msg);
 }
 
@@ -721,7 +721,7 @@ bool AddArgument(ArgumentParser parser, const char* short_name,
                  const char* long_name, char* dest, const char* description,
                  Nargs nargs, ValidateString validate, const char* err_msg) {
   return AddArgumentCommon(parser, short_name, long_name, dest, description,
-                           nargs, ARG_STRING, reinterpret_cast<void*>(validate),
+                           nargs, kArgString, reinterpret_cast<void*>(validate),
                            err_msg);
 }
 
@@ -730,7 +730,7 @@ bool AddArgument(ArgumentParser parser, const char* short_name,
                  const char* description, Nargs nargs, ValidateString validate,
                  const char* err_msg) {
   return AddArgumentCommon(parser, short_name, long_name, dest, description,
-                           nargs, ARG_STRING, reinterpret_cast<void*>(validate),
+                           nargs, kArgString, reinterpret_cast<void*>(validate),
                            err_msg);
 }
 
@@ -738,13 +738,13 @@ bool AddArgument(ArgumentParser parser, const char* short_name,
 bool AddArgument(ArgumentParser parser, int* dest, const char* description,
                  Nargs nargs, ValidateInt validate, const char* err_msg) {
   return AddArgumentCommon(parser, nullptr, nullptr, dest, description, nargs,
-                           ARG_INT, reinterpret_cast<void*>(validate), err_msg);
+                           kArgInt, reinterpret_cast<void*>(validate), err_msg);
 }
 
 bool AddArgument(ArgumentParser parser, float* dest, const char* description,
                  Nargs nargs, ValidateFloat validate, const char* err_msg) {
   return AddArgumentCommon(parser, nullptr, nullptr, dest, description, nargs,
-                           ARG_FLOAT, reinterpret_cast<void*>(validate),
+                           kArgFloat, reinterpret_cast<void*>(validate),
                            err_msg);
 }
 
@@ -752,14 +752,14 @@ bool AddArgument(ArgumentParser parser, char (*dest)[128],
                  const char* description, Nargs nargs, ValidateString validate,
                  const char* err_msg) {
   return AddArgumentCommon(parser, nullptr, nullptr, dest, description, nargs,
-                           ARG_STRING, reinterpret_cast<void*>(validate),
+                           kArgString, reinterpret_cast<void*>(validate),
                            err_msg);
 }
 
 bool AddArgument(ArgumentParser parser, char* dest, const char* description,
                  Nargs nargs, ValidateString validate, const char* err_msg) {
   return AddArgumentCommon(parser, nullptr, nullptr, dest, description, nargs,
-                           ARG_STRING, reinterpret_cast<void*>(validate),
+                           kArgString, reinterpret_cast<void*>(validate),
                            err_msg);
 }
 

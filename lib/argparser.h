@@ -5,7 +5,7 @@
 
 namespace nargparse {
 
-enum ArgType { ARG_INT, ARG_FLOAT, ARG_STRING, ARG_FLAG };
+enum ArgType { kArgInt, kArgFloat, kArgString, kArgFlag };
 
 enum Nargs {
   kNargsOptional,
