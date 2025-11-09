@@ -55,6 +55,22 @@ static bool IncreaseArgsCapacity(ArgumentParser parser) {
   if (!new_args) {
     return false;
   }
+  for (int i = parser->args_capacity; i < new_capacity; ++i) {
+    new_args[i].short_name = nullptr;
+    new_args[i].long_name = nullptr;
+    new_args[i].description = nullptr;
+    new_args[i].dest = nullptr;
+    new_args[i].type = ARG_INT;
+    new_args[i].nargs = kNargsRequired;
+    new_args[i].validate = nullptr;
+    new_args[i].err_msg = nullptr;
+    new_args[i].count = 0;
+    new_args[i].is_flag = false;
+    new_args[i].has_value = false;
+    new_args[i].repeated_values = nullptr;
+    new_args[i].repeated_capacity = 0;
+    new_args[i].repeated_size = 0;
+  }
 
   parser->args = new_args;
   parser->args_capacity = new_capacity;
@@ -466,6 +482,12 @@ ArgumentParser CreateParser(const char* program_name, size_t max_arg_len) {
   parser->args_capacity = 0;
   parser->args_count = 0;
   parser->show_help = false;
+
+  if (!IncreaseArgsCapacity(parser)) {
+    delete parser;
+    return nullptr;
+  }
+
   return parser;
 }
 
@@ -475,16 +497,17 @@ void FreeParser(ArgumentParser& parser) {
   if (!parser) {
     return;
   }
-  for (int i = 0; i < parser->args_count; ++i) {
-    ArgumentSpec* arg = &parser->args[i];
-    if (arg->repeated_values) {
-      free(arg->repeated_values);
-      arg->repeated_values = nullptr;
-    }
-    arg->dest = nullptr;
-  }
   if (parser->args) {
+    for (int i = 0; i < parser->args_count; ++i) {
+      ArgumentSpec* arg = &parser->args[i];
+      if (arg->repeated_values) {
+        free(arg->repeated_values);
+        arg->repeated_values = nullptr;
+      }
+    }
+
     free(parser->args);
+    parser->args = nullptr;
   }
 
   delete parser;
