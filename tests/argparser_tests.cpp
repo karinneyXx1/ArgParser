@@ -1092,3 +1092,98 @@ TEST_F(ArgParserTest, MissingRequiredValueFails) {
   const char* argv[] = {"program", "--port"};
   EXPECT_FALSE(nargparse::Parse(parser_, 2, argv));
 }
+
+TEST_F(ArgParserTest, NegativeNumberAsPositional) {
+  int value = 0;
+
+  nargparse::AddArgument(parser_, &value, "value");
+
+  const char* argv[] = {"program", "-42"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv));
+  EXPECT_EQ(value, -42);
+}
+
+TEST_F(ArgParserTest, NegativeNumberWithEquals) {
+  int value = 0;
+
+  nargparse::AddArgument(parser_, "-n", "--number", &value, "number");
+
+  const char* argv[] = {"program", "--number=-100"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv));
+  EXPECT_EQ(value, -100);
+}
+
+TEST_F(ArgParserTest, DoubleDash) {
+  bool flag = false;
+  char file[kMaxArgLen] = {};
+
+  nargparse::AddFlag(parser_, "-f", "--flag", &flag, "flag");
+  nargparse::AddArgument(parser_, &file, "file");
+
+  const char* argv[] = {"program", "--", "-f"};
+  EXPECT_FALSE(nargparse::Parse(parser_, 3, argv));
+}
+
+TEST_F(ArgParserTest, EmptyStringValue) {
+  char value[kMaxArgLen] = {};
+
+  nargparse::AddArgument(parser_, "-s", "--str", &value, "string");
+
+  const char* argv[] = {"program", "-s", ""};
+  EXPECT_TRUE(nargparse::Parse(parser_, 3, argv));
+  EXPECT_STREQ(value, "");
+}
+
+TEST_F(ArgParserTest, EmptyPositionalString) {
+  char value[kMaxArgLen] = {};
+
+  nargparse::AddArgument(parser_, &value, "value");
+
+  const char* argv[] = {"program", ""};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv));
+  EXPECT_STREQ(value, "");
+}
+
+TEST_F(ArgParserTest, StringOneByteOverBoundary) {
+  char buffer[kMaxArgLen] = {};
+
+  nargparse::AddArgument(parser_, "-s", "--str", &buffer, "string");
+
+  char toobig[kMaxArgLen + 1] = {};
+  std::memset(toobig, 'a', kMaxArgLen);
+
+  const char* argv[] = {"program", "-s", toobig};
+  EXPECT_FALSE(nargparse::Parse(parser_, 3, argv));
+}
+
+TEST_F(ArgParserTest, RepeatedMixedSyntax) {
+  int first = 0;
+
+  nargparse::AddArgument(parser_, "-n", "--number", &first, "numbers",
+                         nargparse::kNargsZeroOrMore);
+
+  const char* argv[] = {"program",     "-n=10",    "-n", "20",
+                        "--number=30", "--number", "40"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 7, argv));
+
+  EXPECT_EQ(first, 10);
+  EXPECT_EQ(nargparse::GetRepeatedCount(parser_, "numbers"), 4);
+
+  int val;
+  nargparse::GetRepeated(parser_, "numbers", 3, &val);
+  EXPECT_EQ(val, 40);
+}
+
+TEST_F(ArgParserTest, ParseTwice) {
+  int value = 0;
+
+  nargparse::AddArgument(parser_, &value, "value");
+
+  const char* argv1[] = {"program", "10"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv1));
+  EXPECT_EQ(value, 10);
+
+  const char* argv2[] = {"program", "20"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv2));
+  EXPECT_EQ(value, 20);
+}
