@@ -1187,3 +1187,109 @@ TEST_F(ArgParserTest, ParseTwice) {
   EXPECT_TRUE(nargparse::Parse(parser_, 2, argv2));
   EXPECT_EQ(value, 20);
 }
+
+TEST_F(ArgParserTest, ParseTwiceWithRepeated) {
+  int first = 0;
+
+  nargparse::AddArgument(parser_, &first, "values",
+                         nargparse::kNargsZeroOrMore);
+
+  const char* argv1[] = {"program", "10", "20"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 3, argv1));
+  EXPECT_EQ(nargparse::GetRepeatedCount(parser_, "values"), 2);
+
+  const char* argv2[] = {"program", "30"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv2));
+  EXPECT_EQ(nargparse::GetRepeatedCount(parser_, "values"), 1);
+}
+
+bool OnlyTen(const int& v) { return v == 10; }
+
+TEST_F(ArgParserTest, ValidatorSingleValue) {
+  int value = 0;
+
+  nargparse::AddArgument(parser_, &value, "value", nargparse::kNargsRequired,
+                         OnlyTen);
+
+  const char* argv1[] = {"program", "10"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv1));
+
+  const char* argv2[] = {"program", "9"};
+  EXPECT_FALSE(nargparse::Parse(parser_, 2, argv2));
+
+  const char* argv3[] = {"program", "11"};
+  EXPECT_FALSE(nargparse::Parse(parser_, 2, argv3));
+}
+
+TEST_F(ArgParserTest, IntMaxBoundary) {
+  int value = 0;
+
+  nargparse::AddArgument(parser_, &value, "value");
+
+  // INT_MAX
+  const char* argv1[] = {"program", "2147483647"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv1));
+  EXPECT_EQ(value, 2147483647);
+
+  // INT_MAX + 1
+  const char* argv2[] = {"program", "2147483648"};
+  EXPECT_FALSE(nargparse::Parse(parser_, 2, argv2));
+}
+
+TEST_F(ArgParserTest, DuplicateShortName) {
+  int a = 0, b = 0;
+
+  nargparse::AddArgument(parser_, "-p", "--port", &a, "port");
+  nargparse::AddArgument(parser_, "-p", "--precision", &b, "precision");
+
+  const char* argv[] = {"program", "-p", "42"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 3, argv));
+}
+
+TEST_F(ArgParserTest, DuplicatePositionalName) {
+  int a = 0, b = 0;
+
+  nargparse::AddArgument(parser_, &a, "value");
+  nargparse::AddArgument(parser_, &b, "value");
+
+  const char* argv[] = {"program", "10", "20"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 3, argv));
+}
+
+TEST_F(ArgParserTest, ValidationFailureChain) {
+  int a = 0, b = 0, c = 0;
+
+  nargparse::AddArgument(parser_, &a, "a", nargparse::kNargsRequired, IsEven);
+  nargparse::AddArgument(parser_, &b, "b", nargparse::kNargsRequired, IsEven);
+  nargparse::AddArgument(parser_, &c, "c", nargparse::kNargsRequired, IsEven);
+
+  const char* argv1[] = {"program", "1", "2", "4"};
+  EXPECT_FALSE(nargparse::Parse(parser_, 4, argv1));
+
+  const char* argv2[] = {"program", "2", "3", "4"};
+  EXPECT_FALSE(nargparse::Parse(parser_, 4, argv2));
+
+  const char* argv3[] = {"program", "2", "4", "5"};
+  EXPECT_FALSE(nargparse::Parse(parser_, 4, argv3));
+
+  const char* argv4[] = {"program", "2", "4", "6"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 4, argv4));
+}
+
+TEST_F(ArgParserTest, NegativeFloat) {
+  float value = 0.0f;
+  nargparse::AddArgument(parser_, &value, "temperature");
+
+  const char* argv[] = {"program", "-15.5"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv));
+  EXPECT_NEAR(value, -15.5f, 0.01f);
+}
+
+TEST_F(ArgParserTest, MultipleSpacesInValue) {
+  char text[kMaxArgLen] = {};
+  nargparse::AddArgument(parser_, &text, "text");
+
+  const char* argv[] = {"program", "hello   world"};
+  EXPECT_TRUE(nargparse::Parse(parser_, 2, argv));
+  EXPECT_STREQ(text, "hello   world");
+}

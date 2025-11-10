@@ -69,6 +69,7 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
   /usr/include/c++/13/bits/utility.h \
   /usr/include/c++/13/cctype \
   /usr/include/c++/13/cerrno \
+  /usr/include/c++/13/climits \
   /usr/include/c++/13/clocale \
   /usr/include/c++/13/compare \
   /usr/include/c++/13/concepts \
@@ -109,7 +110,9 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
   /usr/include/errno.h \
   /usr/include/features-time64.h \
   /usr/include/features.h \
+  /usr/include/limits.h \
   /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
   /usr/include/locale.h \
   /usr/include/pthread.h \
   /usr/include/sched.h \
@@ -131,8 +134,11 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
   /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
   /usr/include/x86_64-linux-gnu/bits/floatn.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
   /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
   /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
   /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
   /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
@@ -185,6 +191,7 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
   /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
   /usr/include/x86_64-linux-gnu/bits/typesizes.h \
   /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
   /usr/include/x86_64-linux-gnu/bits/waitflags.h \
   /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
   /usr/include/x86_64-linux-gnu/bits/wchar.h \
@@ -192,6 +199,7 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
   /usr/include/x86_64-linux-gnu/bits/wchar2.h \
   /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -209,12 +217,18 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
   /usr/include/x86_64-linux-gnu/sys/select.h \
   /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
-  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
 
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h:
 
 /usr/include/x86_64-linux-gnu/sys/single_threaded.h:
 
@@ -236,13 +250,13 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h:
 
+/usr/include/x86_64-linux-gnu/bits/xopen_lim.h:
+
 /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
 
 /usr/include/x86_64-linux-gnu/bits/uintn-identity.h:
 
 /usr/include/x86_64-linux-gnu/bits/typesizes.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/waitflags.h:
 
@@ -265,6 +279,14 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h:
 
 /usr/include/c++/13/cwchar:
 
@@ -292,9 +314,15 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 
 /usr/include/c++/13/cstdbool:
 
+/usr/include/c++/13/climits:
+
 /usr/include/c++/13/bits/stl_iterator_base_funcs.h:
 
 /usr/include/c++/13/debug/assertions.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/select2.h:
 
 /usr/include/c++/13/bits/streambuf_iterator.h:
 
@@ -313,6 +341,10 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 /usr/include/x86_64-linux-gnu/bits/stdio.h:
 
 /usr/include/time.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/local_lim.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 
@@ -334,15 +366,13 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 
 /usr/include/x86_64-linux-gnu/bits/stdio2-decl.h:
 
-/usr/include/c++/13/bits/memoryfwd.h:
-
 /usr/include/c++/13/bits/basic_string.tcc:
+
+/usr/include/linux/limits.h:
 
 /usr/include/c++/13/bits/charconv.h:
 
 /usr/include/c++/13/bits/basic_ios.tcc:
-
-/usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h:
 
 /usr/include/c++/13/bits/basic_ios.h:
 
@@ -353,10 +383,6 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h:
 
 /home/karina/ITMO/основы\ программирования/labwork3-karinneyXx1/lib/argparser.h:
-
-/usr/include/c++/13/cwctype:
-
-/usr/include/c++/13/bits/postypes.h:
 
 /usr/include/wchar.h:
 
@@ -430,6 +456,10 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 
 /usr/include/x86_64-linux-gnu/bits/libc-header-start.h:
 
+/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
+
+/usr/include/c++/13/backward/binders.h:
+
 /usr/include/c++/13/bits/locale_facets.h:
 
 /usr/include/x86_64-linux-gnu/asm/errno.h:
@@ -486,13 +516,25 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 
 /usr/include/c++/13/bits/locale_facets.tcc:
 
+/usr/include/c++/13/bits/memoryfwd.h:
+
+/usr/include/x86_64-linux-gnu/bits/posix1_lim.h:
+
 /usr/include/c++/13/clocale:
 
 /usr/include/c++/13/bits/locale_classes.tcc:
 
+/usr/include/c++/13/bits/postypes.h:
+
+/usr/include/c++/13/cwctype:
+
 /usr/include/c++/13/debug/debug.h:
 
+/usr/include/x86_64-linux-gnu/bits/uio_lim.h:
+
 /usr/include/c++/13/exception:
+
+/usr/include/x86_64-linux-gnu/bits/posix2_lim.h:
 
 /usr/include/c++/13/ext/atomicity.h:
 
@@ -550,6 +592,8 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 
 /usr/include/features-time64.h:
 
+/usr/include/limits.h:
+
 /usr/include/locale.h:
 
 /usr/include/c++/13/iosfwd:
@@ -565,10 +609,6 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 /usr/include/sched.h:
 
 /usr/include/wctype.h:
-
-/usr/include/c++/13/backward/binders.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/floatn-common.h:
 
@@ -625,13 +665,3 @@ lib/CMakeFiles/argparser.dir/argparser.cpp.o: /home/karina/ITMO/основы\ п
 /usr/include/x86_64-linux-gnu/bits/types/FILE.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
-
-/usr/include/x86_64-linux-gnu/bits/select2.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:

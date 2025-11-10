@@ -1,5 +1,6 @@
 #include "argparser.h"
 
+#include <climits>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
@@ -98,6 +99,12 @@ static bool ParseIntValue(const char* str, int* result) {
     if (*str >= '0' && *str <= '9') {
       has_digits = true;
       int digit = *str - '0';
+      if (value * 10 > INT_MAX) {
+        return false;
+      }
+      if (value == INT_MAX / 10 && digit > INT_MAX % 10) {
+        return false;
+      }
       value = value * 10 + digit;
       str++;
     } else if (*str == ' ') {
@@ -224,6 +231,23 @@ static ArgumentSpec* FindArgument(ArgumentParser parser, const char* name) {
   return nullptr;
 }
 
+static void ResetParserState(ArgumentParser parser) {
+  if (!parser) return;
+
+  for (int i = 0; i < parser->args_count; ++i) {
+    ArgumentSpec* arg = &parser->args[i];
+    arg->count = 0;
+    arg->has_value = false;
+    arg->repeated_size = 0;
+
+    if (arg->repeated_values) {
+      free(arg->repeated_values);
+      arg->repeated_values = nullptr;
+      arg->repeated_capacity = 0;
+    }
+  }
+}
+
 static ArgumentSpec* FindPositionalArgument(ArgumentParser parser, int index) {
   if (!parser) return nullptr;
 
@@ -249,11 +273,22 @@ static bool IsNegativeNumber(const char* str) {
     return false;
   }
 
+  if (str[1] < '0' || str[1] > '9') {
+    return false;
+  }
+
+  bool has_dot = false;
   for (int i = 1; str[i] != '\0'; i++) {
-    if (str[i] < '0' || str[i] > '9') {
+    if (str[i] == '.') {
+      if (has_dot) {
+        return false;
+      }
+      has_dot = true;
+    } else if (str[i] < '0' || str[i] > '9') {
       return false;
     }
   }
+
   return true;
 }
 
@@ -518,7 +553,7 @@ bool Parse(ArgumentParser parser, int argc, const char* argv[]) {
   if (!parser || argc < 1 || !argv) {
     return false;
   }
-
+  ResetParserState(parser);
   parser->program_name = argv[0];
 
   size_t positional_index = 0;
